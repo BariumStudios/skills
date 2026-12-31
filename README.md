@@ -24,7 +24,7 @@ npx skills add BariumStudios/skills
 
 ```
 /plugin marketplace add BariumStudios/skills
-/plugin install barium@barium-skills
+/plugin install bariumstudios@barium-skills
 ```
 
 **By hand**: copy `skills/barium-scenes` into your agent's skills folder, such as `~/.claude/skills/` for Claude Code.

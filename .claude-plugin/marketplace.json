@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "barium",
+      "name": "bariumstudios",
       "description": "Build time-animated 3D globe scenes in Barium (bariumstudios.com) by describing them",
       "source": "./",
       "strict": false,

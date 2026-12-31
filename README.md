@@ -20,10 +20,13 @@ They follow the open [Agent Skills](https://agentskills.io) format, so they work
 npx skills add BariumStudios/skills
 ```
 
-**Claude Code**, as a plugin:
+**Claude Code**, as a plugin. Run both: the first adds this repository as a source, the second installs the plugin from it.
 
 ```
 /plugin marketplace add BariumStudios/skills
+```
+
+```
 /plugin install bariumstudios@barium-skills
 ```
 

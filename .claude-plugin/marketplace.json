@@ -1,0 +1,19 @@
+{
+  "name": "barium-skills",
+  "owner": {
+    "name": "BariumStudios"
+  },
+  "metadata": {
+    "description": "Agent skills for Barium, the 4D globe scene editor",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "barium",
+      "description": "Build time-animated 3D globe scenes in Barium (bariumstudios.com) by describing them",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/barium-scenes"]
+    }
+  ]
+}

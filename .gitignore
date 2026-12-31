@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+
+# Written by the example. The ids belong to one person's saved scene.
+examples/**/draft.czml
+examples/**/scene.czml
+examples/**/scene.ids.json
+
+evals/results/

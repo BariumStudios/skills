@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: gps-csv-with-data
+expected_outcome: |
+  A moving buoy with sea temperature as a numeric series, a Data widget showing it, and the values clearly described as invented. Longitude and latitude are the right way round.
